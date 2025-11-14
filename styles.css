@@ -1,0 +1,81 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #4CAF50;
+  color: #FFFFFF;
+  overflow: hidden;
+  padding: 20px;
+}
+header h1 {
+  font-family: "Sansita Swashed", sans-serif;
+  float: left;
+  margin: 0;
+  padding: 0 10px;
+}
+header nav {
+  display: block;
+  float: right;
+  margin-top: 10px;
+}
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+header nav ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+header nav ul li a {
+  color: #FFFFFF;
+  font-family: "Roboto", sans-serif;
+  text-decoration: none;
+}
+header nav ul li a:hover {
+  text-decoration: underline;
+}
+
+.banner {
+  background-image: url("/assets/background.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 75vh;
+  text-align: center;
+}
+.banner h2 {
+  color: #FFFFFF;
+  font-family: "Sansita Swashed", sans-serif;
+  font-size: 75px;
+  padding-top: 75px;
+}
+.banner p {
+  color: #FFFFFF;
+  font-family: "Roboto", sans-serif;
+  font-size: 25px;
+  margin-top: 25px;
+}
+.banner button {
+  background-color: #4CAF50;
+  border: none;
+  border-radius: 30px;
+  color: #FFFFFF;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: 30px;
+  padding: 20px 40px;
+}
+
+footer {
+  background-color: #4CAF50;
+  padding: 20px;
+  text-align: center;
+}
+footer p {
+  color: #FFFFFF;
+  font-family: "Roboto", sans-serif;
+}/*# sourceMappingURL=styles.css.map */
